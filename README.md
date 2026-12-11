@@ -1,15 +1,21 @@
 # David Joaquim
 
-**Data Science Student · Aspiring Quantitative Analyst**
+### Data Science Student | Aspiring Data Scientist
 
-I’m a Data Science undergraduate at Nile University of Nigeria, building practical skills in Python, data analysis, and quantitative finance.
+I’m a Data Science undergraduate at Nile University of Nigeria, interested in using data, statistics, and programming to understand problems and develop practical solutions.
 
-My interests include:
-- Data-driven problem solving and exploratory analysis
-- Financial markets, systematic trading, and risk
-- Time-series analysis and machine learning
+I enjoy exploring datasets, identifying patterns, communicating insights through visualisations, and steadily building the technical foundations needed for effective data science.
 
-### Tools & Technologies
+### Areas of Interest
+
+- Data analysis and exploratory data analysis
+- Statistics and applied mathematics
+- Data visualisation and storytelling
+- Machine learning and predictive modelling
+- Python-based analytical projects
+- Financial and economic data as an application area
+
+### Tools I’m Learning & Using
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -17,18 +23,18 @@ My interests include:
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
-### Currently Building
+### What I’m Working On
 
-- Strong foundations in Python and the data science ecosystem
-- End-to-end data analysis projects with clear documentation
-- Knowledge of statistics, financial time series, and quantitative research
+- Strengthening my Python and data analysis skills
+- Building projects around real-world datasets
+- Improving my understanding of statistics and machine learning
+- Learning to turn raw data into clear, useful insights
 
-### GitHub Activity
+### GitHub Overview
 
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=davido-quant&show_icons=true&hide_border=true&rank_icon=github" height="150" alt="GitHub statistics" />
@@ -37,4 +43,4 @@ My interests include:
 
 ---
 
-*Learning consistently. Building carefully. Improving through practice.*
+*Curious about data. Focused on learning. Committed to building useful things.*
